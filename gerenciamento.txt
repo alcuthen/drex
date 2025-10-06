@@ -1,0 +1,100 @@
+A linguagem a ser utilizada
+    Excelente pergunta — criar um **app bancário com stablecoin baseada em blockchain** envolve **múltiplas camadas de tecnologia**, e portanto **várias linguagens** podem ser usadas, cada uma com seu papel.
+Aqui vai um panorama prático, como se fosse o roteiro de uma arquitetura profissional 👇
+
+---
+
+### 🧩 1. **Camada Blockchain (Smart Contracts)**
+
+É onde a **stablecoin** em si é criada e gerida (emissão, queima, transferências, etc).
+
+* **Linguagens ideais:**
+
+  * **Solidity** → para blockchains compatíveis com Ethereum (Ethereum, Polygon, Binance Smart Chain, Avalanche, etc).
+
+    * Ferramentas: Hardhat, Truffle, OpenZeppelin.
+  * **Rust** → se quiser algo mais moderno e seguro (usado em Solana, Near, Substrate/Polkadot).
+  * **Move** → se quiser explorar blockchains mais voltadas à finanças seguras como Aptos ou Sui.
+
+* **O que você programa aqui:**
+
+  * Contrato do token (padrão ERC-20 ou similar)
+  * Mecanismos de lastro (ex: stablecoin atrelada ao real ou dólar)
+  * Auditorias de segurança e funções de governança
+
+---
+
+### 🏦 2. **Back-end bancário**
+
+Controla as operações fora da blockchain — autenticação, compliance (KYC/AML), registro de clientes, API de câmbio, integração com bancos tradicionais, etc.
+
+* **Linguagens mais usadas:**
+
+  * **Node.js (JavaScript/TypeScript)** → popular em fintechs, ótimo para lidar com APIs e integrações.
+  * **Python (com Django ou FastAPI)** → forte em segurança e análise financeira.
+  * **Go (Golang)** → muito usado em sistemas de alta performance e blockchain (por exemplo, o próprio Ethereum usa Go).
+  * **Java/Kotlin** → preferido por bancos tradicionais pela robustez e integração com sistemas legados.
+
+* **Frameworks/API típicos:**
+  Express (Node), NestJS (TypeScript), FastAPI (Python), Gin (Go), Spring Boot (Java).
+
+---
+
+### 📱 3. **Front-end (App bancário)**
+
+Interface para o usuário acessar a conta, enviar tokens, ver saldo, etc.
+
+* **Linguagens e frameworks:**
+
+  * **React Native** → app híbrido para Android e iOS.
+  * **Flutter (Dart)** → app multiplataforma com ótimo desempenho.
+  * **Swift/Kotlin** → se quiser apps nativos para iOS/Android.
+  * **Web3.js / Ethers.js** → para o app se conectar com contratos blockchain.
+
+---
+
+### 🔗 4. **Integração com Blockchain (Web3 Layer)**
+
+Para que o app e o back-end conversem com os contratos inteligentes.
+
+* **Bibliotecas:**
+
+  * **Ethers.js** (JS/TS)
+  * **Web3.py** (Python)
+  * **Solana Web3.js** (para Solana)
+  * **Polkadot.js** (para Substrate)
+
+---
+
+### 💰 5. **Stablecoin e compliance**
+
+Se a stablecoin for lastreada (por exemplo, 1 token = 1 real), você precisa:
+
+* **Infra de custódia e auditoria** (API com bancos e reguladores).
+* **Oráculos** (Chainlink, Band Protocol) para sincronizar taxas e valores de lastro.
+* **Auditoria e KYC/AML** para estar em conformidade com leis financeiras.
+
+---
+
+### ⚙️ Sugestão de stack moderna e realista
+
+Se você quer começar **agora**, com ferramentas populares e documentação abundante:
+
+| Camada                   | Tecnologia sugerida             |
+| ------------------------ | ------------------------------- |
+| Blockchain               | Solidity (Ethereum / Polygon)   |
+| Back-end                 | Node.js com NestJS + PostgreSQL |
+| Front-end                | React Native + Ethers.js        |
+| Oráculos / APIs externas | Chainlink                       |
+| Infra de deploy          | AWS / Infura / Alchemy          |
+
+---
+
+Se quiser, posso montar um **roteiro de desenvolvimento completo** (ex: “roadmap técnico” com ordem de aprendizado, ferramentas e ambiente de testes) — quer que eu monte isso para você?
+
+Tecnologia -- ferramentas VSCode + Git + IA
+O que o projeto propõe
+    Criar um aplicativo bancário com uso de IA
+Quais são os requisito estabelecidos?
+Qual o prazo de entrega?
+
